@@ -64,7 +64,7 @@
     "title": "GPU Test",
     "desc": "显卡能力测试",
     "links": {
-      "http": "https://llm-bench.io/benchmarks",
+      "http": "https://llm-bench.io/models/qwen3-5-9b",
       "hfCn": "https://cpuck.com/gpu/",
       "hf": "https://weicj.github.io/LLM-Speed-Chat/"
     },
