@@ -183,5 +183,16 @@
     ],
     "file": "data/html/22.html",
     "markdown": "data/md/22.md"
+  },
+  "24": {
+    "url": "/hf-download.html",
+    "aliases": [
+      "/24",
+      "/24.html",
+      "/blog/24.html",
+      "/blog/posts/issue-24.html"
+    ],
+    "file": "data/html/24.html",
+    "markdown": "data/md/24.md"
   }
 }
